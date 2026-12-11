@@ -1,0 +1,6 @@
+{
+  "name": "StockLedger",
+  "description": "Business inventory, purchase & return invoices, supplier payables, and multi-channel cashbook expense tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
